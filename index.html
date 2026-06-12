@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="main.css">
+    <title>Calculate </title>
+</head>
+
+<body>
+    <form class="Calculate">
+        <div class="form-group">
+            <input type="text">
+        </div>
+        <div class="form-group">
+            <button type="button" onclick="advalue('%')">%</button>
+            <button type="button" onclick="clearVal()">C</button>
+            <button type="button" onclick="deleteVAl()">DEL </button >
+            <button type="button" onclick="advalue('/')">/</button >
+        </div>
+        <div class="form-group">
+            <button type="button" onclick="advalue('1')">1</button>
+            <button type="button" onclick="advalue('2')">2</button >
+            <button type="button"onclick="advalue('3')" >3</button >
+            <button type="button" onclick="advalue('+')">+</button >
+        </div>
+        <div class="form-group">
+            <button type="button"onclick="advalue('4')" >4</button >
+            <button type="button" onclick="advalue('5')">5</button>
+            <button type="button" onclick="advalue('6')">6</button >
+            <button type="button"onclick="advalue('-')" >-</button>
+        </div>
+        <div class="form-group">
+            <button type="button"onclick="advalue('7')" >7</button>
+            <button type="button" onclick="advalue('8')">8</button>
+            <button type="button" onclick="advalue('9')">9</button >
+            <button type="button" onclick="advalue('*')">*</button>
+        </div>
+        <div class="form-group">
+            <button type="button"onclick="advalue('00')" >00</button >
+             <button type="button" onclick="advalue('0')">0</button >
+            <button type="button" onclick="advalue('.')">.</button >
+            <button type="button"  class="eqval" onclick="eqvqlVal()">=</button >
+        </div>
+
+
+
+
+
+    </form>
+    <script src="app.js"></script>
+</body>
+
+</html>
